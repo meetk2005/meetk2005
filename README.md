@@ -52,7 +52,7 @@
 - 🚗 ESP32 GPS Tracking System  
 - 🛒 Full-Stack E-commerce Website (React + Spring Boot + PostgreSQL)  
 - 📝 To-Do App & Beginner-to-Advanced Web Projects  
-- 🔐 Blockchain-based Financial Services Concept Project  
+
 
 ---
 
