@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Manmeet Kaur</h1>
-<h3 align="center">💖 Frontend Developer | 🌸 Tech Girl | 🚀 IoT Enthusiast | 🇮🇳 From India</h3>
+<h3 align="center">💖 Full-Stack Developer (Java + React) | 🌸 Tech Girl | 🇮🇳 From India</h3>
 
 ---
 
@@ -9,6 +9,7 @@
 💻 I enjoy mixing creativity with code — especially React + IoT magic 💡  
 🌷 I believe in growth, consistency, and turning small ideas into big projects.  
 🌟 Calm personality, but super serious about my goals.
+🧩 Solved 375+ problems on LeetCode
 
 ---
 
@@ -49,9 +50,10 @@
 
 ### 🌸 Projects I’m Proud Of
 
-- 🚗 ESP32 GPS Tracking System  
-- 🛒 Full-Stack E-commerce Website (React + Spring Boot + PostgreSQL)  
-- 📝 To-Do App & Beginner-to-Advanced Web Projects  
+- 🎥 [InterviewSphere](https://github.com/meetk2005/interviewsphere) – real-time interview platform (WebRTC, Socket.io, JWT, code execution)
+- 📚 [SkillStream](https://github.com/meetk2005/skillStream) – Spring Boot + React learning platform (MongoDB → PostgreSQL migration)
+- 🛒 Full-Stack E-commerce Website (React + Spring Boot + PostgreSQL)
+- 🚗 ESP32 GPS Tracking System 
 
 
 ---
