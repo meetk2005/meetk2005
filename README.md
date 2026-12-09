@@ -61,7 +61,7 @@
 ### 📊 GitHub Energy
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=radical" />
+  <img src="https://github-readme-stats.vercel.app/api?username=meetk2005&show_icons=true&theme=radical" />
 </p>
 
 ---
