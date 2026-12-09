@@ -8,7 +8,7 @@
 🎓 I'm Manmeet, a passionate B.Tech student who loves building clean, aesthetic, and powerful web experiences.  
 💻 I enjoy mixing creativity with code — especially React + IoT magic 💡  
 🌷 I believe in growth, consistency, and turning small ideas into big projects.  
-🌟 Calm personality, but super serious about my goals.
+🌟 Calm personality, but super serious about my goals.   
 🧩 Solved 375+ problems on LeetCode
 
 ---
